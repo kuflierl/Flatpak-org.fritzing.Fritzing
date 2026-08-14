@@ -33,8 +33,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://archives.boost.io/release/1.87.0/source/boost_1_87_0.tar.bz2",
-                    "sha256": "af57be25cb4c4f4b413ed692fe378affb4352ea50fbe294a11ef548f4d527d89",
+                    "url": "https://archives.boost.io/release/1.92.0/source/boost_1_92_0.tar.bz2",
+                    "sha256": "5c1d40cb8e19adbf740a4ec2da35b3e58f3f5804b1dce44deb53df72193cbc6c",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 6845,
@@ -61,8 +61,8 @@
                 {
                     "type": "git",
                     "url": "https://git.code.sf.net/p/ngspice/ngspice",
-                    "tag": "ngspice-44",
-                    "commit": "01a153c9a55bde276394ab4a2fd6826e2cc78fcb",
+                    "tag": "ngspice-47",
+                    "commit": "a80f6e3e95d51534905b1f23410a951802666656",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^ngspice-([\\d]+)$"
@@ -94,8 +94,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/stachenov/quazip",
-                    "tag": "v1.5",
-                    "commit": "3fd3b299b875fbd2beac4894b8a870d80022cad7",
+                    "tag": "v1.7.2",
+                    "commit": "3108956647d02547615d4b9aca71b0c517f6dda1",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
@@ -113,8 +113,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/libgit2/libgit2",
-                    "tag": "v1.9.0",
-                    "commit": "338e6fb681369ff0537719095e22ce9dc602dbf0",
+                    "tag": "v1.9.7",
+                    "commit": "49e408b3208bc3093757a1c2db938d3590f3f412",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
